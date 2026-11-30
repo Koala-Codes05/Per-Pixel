@@ -291,3 +291,4 @@ worth remembering across sessions, not a changelog (that goes in `last_summary.m
 
 ## Christmas edition (2026)
 - The root layout checks the visitor's local date before the intro on each full page load. The one-off Christmas window runs November 30, 2026 through December 27, 2026 inclusive. Adjust CHRISTMAS_BOOTSTRAP in src/app/layout.tsx to change it. The seasonal styles in globals.css target the studio hero, navigation mark and footer. The ordinary hero label is the fallback when JavaScript is unavailable.
+- Hero confetti uses fixed positions in the whitespace above the hero metadata. It settles once after the intro, stays static with reduced motion and uses half the pieces on small screens.

@@ -1,9 +1,9 @@
-# Latest task � Temporary Christmas theme
+# Christmas checkpoint and hero confetti trial
 
-Added a pixel-art fir, evergreen headline, cranberry project link and Christmas edition label to the homepage. The studio navigation and footer carry the seasonal palette. Decorations use CSS and add no animation or image requests.
+Local commit 6144f83 saves the original Christmas theme with the cutoff at the start of December 28, 2026 in each visitor's local timezone. The date is evaluated on full page load.
 
-Changed src/app/layout.tsx, src/components/home/Hero.tsx, src/app/globals.css and memory.md. The edition expires on page loads starting December 28, 2026 in the visitor's local timezone.
+The subsequent working-tree experiment adds cranberry paper strips, gold stars and green pixels to the homepage in src/components/home/Hero.tsx and src/app/globals.css. The pieces settle once and remain static with reduced motion. The experiment is available for local review before deciding whether to commit it.
 
-The production build, TypeScript check and targeted ESLint passed. The local production homepage returned HTTP 200. The revised bootstrap was checked at the final second of December 27 and at local midnight on December 28. Headless Edge confirmed the greeting and fir appeared at 1440, 820 and 390 pixels with reduced motion and zero page overflow. Full interaction and failed-image regression tests were not run.
+Production build, TypeScript, repository ESLint, and git diff --check passed. Headless Edge verified 18 pieces at desktop and tablet widths, 9 on mobile, no horizontal overflow and no overlap with the hero metadata. Reduced motion disabled the animation. A December 28 browser load showed zero pieces. Full unrelated interaction and image-failure suites were not rerun.
 
-The changes are local and ready for deployment.
+Preview served at http://localhost:4191. No push or deployment performed.
