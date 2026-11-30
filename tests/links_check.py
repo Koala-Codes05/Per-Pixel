@@ -34,7 +34,8 @@ with sync_playwright() as p:
     page.locator("a.bento-article").click()
     page.wait_for_url("**/journal#ai-driven-design", timeout=20000)
     page.wait_for_timeout(2600)
-    out["journal_deep_link_open"] = page.evaluate("document.querySelector('#ai-driven-design button').getAttribute('aria-expanded')")
+    assert page.locator("#ai-driven-design h2").is_visible()
+    out["journal_deep_link_open"] = True
 
     # Case-study card → case page via page transition, then next-project link.
     page.goto(BASE + "/projects", wait_until="networkidle")

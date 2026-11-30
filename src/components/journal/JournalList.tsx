@@ -6,15 +6,6 @@ import { PROJECTS } from "@/lib/site";
 
 const POSTS = [
   {
-    slug: "ai-driven-design",
-    title: "Artist Redefining Architecture with AI-Driven Design",
-    date: "Sep 2026",
-    excerpt:
-      "AI doesn't design for us — it widens the sketchbook. A look at how generative studies feed into a disciplined editorial process without flattening the result.",
-    image: PROJECTS[0].image,
-    alt: PROJECTS[0].alt,
-  },
-  {
     slug: "motion-with-meaning",
     title: "Motion That Carries Meaning, Not Decoration",
     date: "Aug 2026",
@@ -37,7 +28,7 @@ const POSTS = [
 export default function JournalList() {
   const [open, setOpen] = useState<number | null>(null);
 
-  // Deep links (e.g. /journal#ai-driven-design from the homepage) open their entry.
+  // Direct links to archive notes expand the matching entry.
   useEffect(() => {
     const sync = () => {
       const index = POSTS.findIndex((post) => `#${post.slug}` === window.location.hash);

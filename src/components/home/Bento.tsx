@@ -4,6 +4,7 @@ import ConceptMark from "@/components/ConceptMark";
 import LiquidDistortion from "@/components/LiquidDistortion";
 import ProjectLink from "@/components/ProjectLink";
 import Reveal from "@/components/Reveal";
+import { JOURNAL_FEATURE } from "@/lib/journal";
 import { PROJECTS } from "@/lib/site";
 
 const chips = ["Branding", "Web design", "Motion"];
@@ -18,13 +19,13 @@ export default function Bento() {
       <div className="bento-grid">
         {/* Article card */}
         <Reveal className="bento-article-slot">
-          <Link href="/journal#ai-driven-design" className="bento-tile bento-article group">
+          <Link href={`/journal#${JOURNAL_FEATURE.slug}`} className="bento-tile bento-article group">
             <span className="bento-journal-top">
-              <span className="bento-kicker">From the journal</span>
+              <span className="bento-kicker">Studio journal</span>
               <Sunburst />
             </span>
             <span className="bento-article-title">
-              Artist Redefining Architecture with AI-Driven Design
+              {JOURNAL_FEATURE.title}
             </span>
             <span className="bento-article-link">Read the story <ArrowUpRight /></span>
           </Link>
