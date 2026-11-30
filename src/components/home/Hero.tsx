@@ -9,7 +9,8 @@ export default function Hero() {
     <section className="home-hero mx-auto max-w-350 px-5 md:px-8" aria-labelledby="hero-heading">
       <div className="hero-meta">
         <span>PerPixel® — Independent design studio</span>
-        <span>Brand &amp; digital experiences</span>
+        <span className="hero-edition-default">Brand &amp; digital experiences</span>
+        <span className="hero-edition-christmas">Christmas at PerPixel</span>
       </div>
       <h1 id="hero-heading" className="hero-title">
         <span>Creative</span>{" "}

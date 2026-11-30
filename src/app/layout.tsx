@@ -6,6 +6,13 @@ import Preloader from "@/components/Preloader";
 import PageTransition from "@/components/PageTransition";
 import { INTRO_BOOTSTRAP } from "@/lib/intro";
 
+// Evaluate on page load so the seasonal edition can end on a statically built site.
+const CHRISTMAS_BOOTSTRAP = `{
+  const now = new Date();
+  if (now >= new Date(2026, 10, 30) && now < new Date(2026, 11, 28))
+    document.documentElement.dataset.season = 'christmas';
+}`;
+
 const archivo = Archivo({
   variable: "--font-archivo",
   subsets: ["latin"],
@@ -31,7 +38,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${archivo.variable} ${instrument.variable} h-full`} suppressHydrationWarning>
       <body className="min-h-full bg-paper text-ink">
-        <div id="pp-intro-bootstrap" dangerouslySetInnerHTML={{ __html: `<script>${INTRO_BOOTSTRAP}</script>` }} />
+        <div id="pp-intro-bootstrap" dangerouslySetInnerHTML={{ __html: `<script>${CHRISTMAS_BOOTSTRAP}\n${INTRO_BOOTSTRAP}</script>` }} />
         <SmoothScroll />
         <Preloader />
         <PageTransition />

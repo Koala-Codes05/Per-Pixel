@@ -201,6 +201,56 @@ html.pp-intro-pending :is(header, main, footer) {
   letter-spacing: 0;
 }
 
+.hero-edition-christmas,
+[data-season="christmas"] .hero-edition-default {
+  display: none;
+}
+
+[data-season="christmas"] .hero-edition-christmas {
+  display: inline;
+  color: #962338;
+  font-family: var(--font-serif);
+  font-size: 1.2em;
+  font-style: italic;
+  text-align: right;
+}
+
+[data-season="christmas"] .hero-title {
+  position: relative;
+  color: #184d39;
+}
+
+/* A stepped fir occupies the space between the two words. */
+[data-season="christmas"] .hero-title::after {
+  content: "";
+  order: 1;
+  align-self: center;
+  width: .55em;
+  aspect-ratio: 7 / 9;
+  background:
+    linear-gradient(#f1c55e 0 0) 50% 0 / 15% 12%,
+    linear-gradient(#cf5360 0 0) 35% 52% / 14% 11%,
+    linear-gradient(#f1c55e 0 0) 67% 75% / 14% 11%,
+    #184d39;
+  background-repeat: no-repeat;
+  clip-path: polygon(43% 0,57% 0,57% 22%,71% 22%,71% 33%,63% 33%,63% 44%,83% 44%,83% 56%,72% 56%,72% 67%,91% 67%,91% 78%,100% 78%,100% 89%,57% 89%,57% 100%,43% 100%,43% 89%,0 89%,0 78%,9% 78%,9% 67%,28% 67%,28% 56%,17% 56%,17% 44%,37% 44%,37% 33%,29% 33%,29% 22%,43% 22%);
+}
+
+[data-season="christmas"] .hero-title-last { order: 2; }
+[data-season="christmas"] .hero-project-link { background: #962338; color: #fff; }
+[data-season="christmas"] .hero-project-link:hover { background: #76192b; }
+[data-season="christmas"] .footer-mark { color: #184d39; }
+[data-season="christmas"] footer:has(.footer-mark) { background-color: #dce8db; }
+[data-season="christmas"] .brand-mark > span:nth-child(odd) { background-color: #a33043; }
+
+@media (max-width: 767px) {
+  [data-season="christmas"] .hero-title::after {
+    position: absolute;
+    inset-inline-start: .18em;
+    bottom: .04em;
+  }
+}
+
 .hero-support {
   display: grid;
   grid-template-columns: 0.7fr 1.3fr;
