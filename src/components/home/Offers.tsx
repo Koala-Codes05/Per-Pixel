@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/home/Bento";
 import OfferScene from "@/components/home/OfferScene";
+import PitchDeckCue from "@/components/home/PitchDeckCue";
 import { OFFERS } from "@/lib/offers";
 
 export default function Offers() {
   return (
+    <>
     <OfferScene
       id="offers"
       count={OFFERS.length}
@@ -59,5 +61,7 @@ export default function Offers() {
         </article>
       ))}
     </OfferScene>
+    <PitchDeckCue />
+    </>
   );
 }

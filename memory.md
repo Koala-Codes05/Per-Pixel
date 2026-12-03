@@ -308,3 +308,9 @@ worth remembering across sessions, not a changelog (that goes in `last_summary.m
 ## Studio journal — 2026-12-01
 
 - The homepage Journal card and the lead note on /journal share the title and fragment in src/lib/journal.ts. Preserve the published #ai-driven-design anchor. The featured spread is readable in the server HTML and its courtyard illustration is credited to the Auriel concept.
+
+## Pitch deck rescue — 2026-12-03
+
+- Public route `/pitch-deck`. It is a fixed-fee redesign of a deck the founder already has, not a fourth studio floor. Keep `OFFERS` in `src/lib/offers.ts` as the three engagements. Prices and the sample URL live in `src/lib/pitch-deck.ts`: Starter $399 / up to 10 slides / 72 hours, Standard $599 / up to 15 slides / 72 hours, 48-hour rush +$200, extra slides $35 each. Editable files are included. The sample Figma file is concept work, not a client project.
+- The page reuses `OfferScene`, the offers-page intro, and the contact-style email row. Do not add it to the primary nav; five links already meet the center mark below 920px. Entry is the offers intro, a cue after the homepage offer scene, and the same cue before the offers-page close. The only action is `mailto:create@perpixel.agency`. Do not ask for or mention a call on this page.
+- The frame email uses `.pitch-frame-mail` (a one-line underline). The wide contact bar does not fit the 14rem offer aside and was splitting the address. The homepage cue needs `word-spacing` because Instrument Serif’s space is too tight at the mobile size and the line reads as one word.

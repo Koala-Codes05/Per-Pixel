@@ -1,9 +1,11 @@
-﻿# Journal feature — 2026-12-01
+﻿# Pitch deck rescue — 2026-12-03
 
-The homepage bento now identifies the Studio journal in larger serif type and links to “Sketching a courtyard with AI.” The Journal opens with the illustrated note, a caption identifying Auriel as a concept and a link to the project. The two older notes remain expandable. Existing article fragments are preserved.
+Added a public `/pitch-deck` page for the fixed-fee deck redesign, linked from the homepage offers scene and the offers page. The three existing engagements are unchanged.
 
-Files touched include the Journal page, JournalList, Bento, globals.css, src/lib/journal.ts, tests/links_check.py and the project handoff files.
+The page uses the offers intro, the pinned `OfferScene`, and the contact email row. Starter is $399 for up to 10 slides in 72 hours. Standard is $599 for up to 15 slides in 72 hours. A 48-hour rush is +$200. Extra slides are $35 each. Editable files are included. The sample Figma file is labelled concept work. The only action is email to create@perpixel.agency.
 
-Production build and TypeScript passed. Repository ESLint passed with its cache under .next/cache after the default cache returned EPERM. Headless Edge at 390, 768 and 1440 pixels checked homepage navigation, lead image decoding, reload, horizontal overflow and keyboard expansion after navigation settled. Mobile used reduced motion. The full site interaction suite and simulated image failures were not run.
+Files: `src/lib/pitch-deck.ts`, `src/app/(site)/pitch-deck/page.tsx`, `src/components/home/PitchDeckCue.tsx`, `src/components/home/Offers.tsx`, `src/app/(site)/offers/page.tsx`, `src/app/globals.css`.
 
-Changes are local. Next editorial step is to choose the next featured studio note.
+`npm run build` passed, including the new route. ESLint on the changed TypeScript files passed with a separate cache. Headless Chromium checked 1440×900, 390×844, and 320×700, plus reduced motion on the first pass. Desktop and phone motion stayed on where the frames fit; the 360×640 pass stacked. No horizontal overflow. The address stays on one line. The homepage cue wraps and keeps word spaces on a phone.
+
+Not merged and not deployed to production. A Vercel preview depends on the pull request.

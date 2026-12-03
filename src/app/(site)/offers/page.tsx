@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "@/components/home/Bento";
 import OfferScene from "@/components/home/OfferScene";
 import Reveal from "@/components/Reveal";
+import PitchDeckCue from "@/components/home/PitchDeckCue";
 import { OFFERS } from "@/lib/offers";
 
 export const metadata: Metadata = {
@@ -27,6 +28,9 @@ export default function OffersPage() {
           </p>
           <p>
             Starting fees assume a defined review cycle and supplied core content. Travel, paid media, third-party tools, filming, complex integrations, and extra pages are scoped separately. If the work falls between these, write anyway.
+          </p>
+          <p>
+            A deck that has to leave this week is separate. <Link href="/pitch-deck">Pitch deck rescue</Link> redesigns slides you already have, for a fixed fee.
           </p>
         </Reveal>
       </header>
@@ -69,6 +73,8 @@ export default function OffersPage() {
           </article>
         ))}
       </OfferScene>
+
+      <PitchDeckCue />
 
       <section className="offers-close" aria-labelledby="offers-close-title">
         <Reveal>

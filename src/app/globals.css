@@ -4694,3 +4694,150 @@ html[data-page-transition] .menu-panel[data-open='false'] { transition: none; }
     padding: clamp(2.5rem, 5vw, 4rem) clamp(24px, 4vw, 64px);
   }
 }
+
+/* Pitch deck rescue — same offer rooms, plus a ledger and a concept sample. */
+.offers-intro-copy a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.pitch-deck-title { max-width: 9.5ch; }
+
+.pitch-cue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  max-width: 1400px;
+  margin: clamp(1.75rem, 4vw, 2.75rem) auto 0;
+  padding: 1.25rem clamp(24px, 4vw, 64px) 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.pitch-cue .home-offers-kicker { margin-bottom: 0; }
+
+.pitch-cue-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  max-width: 100%;
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 3.4vw, 2.65rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  word-spacing: 0.22em;
+}
+
+.pitch-cue-link span { display: block; max-width: 14em; }
+.pitch-cue-link em { font-style: italic; }
+.pitch-cue-link svg { width: 0.95rem; height: 0.95rem; flex-shrink: 0; }
+
+.pitch-frame-mail {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.35rem;
+  border-bottom: 1px solid var(--color-ink);
+  padding-bottom: 0.15rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.pitch-frame-mail svg { width: 0.9rem; height: 0.9rem; }
+
+.pitch-ledger {
+  max-width: 1400px;
+  margin-inline: auto;
+  padding: clamp(3.5rem, 7vw, 5.5rem) clamp(24px, 4vw, 64px) 0;
+}
+
+.pitch-ledger h2 {
+  max-width: 12ch;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.pitch-ledger-list {
+  max-width: 40rem;
+  margin-top: 1.75rem;
+  border-top: 1px solid var(--color-line-strong);
+}
+
+.pitch-ledger-list div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.25rem;
+  border-bottom: 1px solid var(--color-line);
+  padding: 0.85rem 0;
+}
+
+.pitch-ledger-list dt {
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+
+.pitch-ledger-list dd {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2vw, 1.85rem);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  text-align: right;
+}
+
+.pitch-ledger-note {
+  max-width: 42ch;
+  margin-top: 1.15rem;
+  font-size: 0.975rem;
+  line-height: 1.45;
+}
+
+.pitch-sample {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  background: var(--color-sage);
+  padding: clamp(3.5rem, 8vw, 6rem) clamp(24px, 4vw, 64px);
+}
+
+.pitch-sample-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.pitch-sample-kicker .home-offers-kicker { margin-bottom: 0; }
+
+.pitch-sample h2 {
+  max-width: 14ch;
+  margin-top: 0.85rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+}
+
+.pitch-sample p {
+  max-width: 36ch;
+  margin-top: 1.15rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.pitch-sample-link { margin-top: 1.5rem; }
+
+@media (max-width: 800px) {
+  .pitch-deck-title { max-width: 11ch; }
+  .pitch-cue {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+  .pitch-cue-link span { max-width: 10em; }
+  .pitch-ledger-list dd { font-size: 1.35rem; }
+}
