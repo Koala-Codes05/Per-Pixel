@@ -1,11 +1,25 @@
-﻿# Pitch deck rescue — 2026-12-03
+# Latest task — 3 Dec 2026 strategy in the playbook
 
-Added a public `/pitch-deck` page for the fixed-fee deck redesign, linked from the homepage offers scene and the offers page. The three existing engagements are unchanged.
+## Changed
 
-The page uses the offers intro, the pinned `OfferScene`, and the contact email row. Starter is $399 for up to 10 slides in 72 hours. Standard is $599 for up to 15 slides in 72 hours. A 48-hour rush is +$200. Extra slides are $35 each. Editable files are included. The sample Figma file is labelled concept work. The only action is email to create@perpixel.agency.
+- Rebuilt the opening of the playbook around the 3 Dec 2026 strategy: the three-goal rule, each named strategy with a goal and status, the agency and studio pilot prices, lead sources, NGO free sites, subcontracting, and emergency offers.
+- Pilot prices are landing page ₹55,000 ($850), campaign creative pack ₹45,000 ($700), small UI/UX assignment ₹65,000 ($1,000), and pitch deck $399 or $599. Each has two revision rounds and editable files. Development and copy are extra.
+- PixieKat stays the only live client work. The page does not suggest a call. Research chapters stay labelled as research. The route is still unlinked, `noindex, nofollow`, and disallowed in `robots.txt`.
 
-Files: `src/lib/pitch-deck.ts`, `src/app/(site)/pitch-deck/page.tsx`, `src/components/home/PitchDeckCue.tsx`, `src/components/home/Offers.tsx`, `src/app/(site)/offers/page.tsx`, `src/app/globals.css`.
+## Relevant files
 
-`npm run build` passed, including the new route. ESLint on the changed TypeScript files passed with a separate cache. Headless Chromium checked 1440×900, 390×844, and 320×700, plus reduced motion on the first pass. Desktop and phone motion stayed on where the frames fit; the 360×640 pass stacked. No horizontal overflow. The address stays on one line. The homepage cue wraps and keeps word spaces on a phone.
+- `src/app/(site)/playbook/page.tsx`
+- `src/components/playbook/PlaybookShowcase.tsx`
+- `src/components/playbook/playbook-data.ts`
+- `docs/playbook/README.md`
+- `memory.md`
 
-Not merged and not deployed to production. A Vercel preview depends on the pull request.
+## Verification
+
+- ESLint on the playbook files passed.
+- `npm run build` passed.
+- `next start` on port 3010: `/playbook` returned 200 and included the three goals, the four pilot prices, NGO free sites, subcontracting, PixieKat, and the no-call line. The homepage had no `/playbook` link. `/robots.txt` disallows `/playbook`. `/sitemap.xml` returned 404.
+
+## Current state and next step
+
+- Open a preview pull request. Do not merge it.
