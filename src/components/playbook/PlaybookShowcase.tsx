@@ -262,9 +262,10 @@ export default function PlaybookShowcase() {
                 that fit. A freelancer account is connected. As of the 2 December scan, that
                 connected account had 0 Connects, so applications have to go out from the second
                 account, which has Connects. Those scans recorded no proposals submitted and no
-                Connects spent. A productised pitch-deck listing is written and waiting for a final
-                check before it is posted. Existing listings should be rechecked as live before any
-                new application goes out.
+                Connects spent. The Project Catalog listing “72-Hour Pitch Deck Redesign” is
+                published: Starter $399, Standard $599, Premium $799 (2 days). Add-ons are an extra
+                slide at $35 and a rush at $200. Existing listings should be rechecked as live
+                before any new application goes out.
               </p>
             </article>
 
@@ -272,7 +273,7 @@ export default function PlaybookShowcase() {
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <h4 className="font-serif text-3xl leading-none">Pitch deck rescue, in 72 hours</h4>
                 <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
-                  Paying client · Sending today
+                  Paying client · 18 of 18 sent
                 </span>
               </div>
               <p className="mt-4 text-sm leading-relaxed text-ink/75">
@@ -291,14 +292,14 @@ export default function PlaybookShowcase() {
                 ))}
               </div>
               <p className="mt-6 text-sm leading-relaxed text-ink/75">
-                Already sent. 2 Dec, evening IST: Folsom AI, Derive and HEAT. 3 Dec, from 2:29 PM
-                IST: Veridox, Vuon, Hardshell, Caelus Space, Now Vision, BugBiome and Puralink. The
-                remaining 8 were still going out while this note was written.
+                All 18 emails are sent: 3 on 2 Dec, and 15 on 3 Dec between 2:29 and 2:49 PM IST.
+                The 2 Dec sends were Folsom AI, Derive and HEAT. The 3 Dec sends include Veridox,
+                Vuon, Hardshell, Caelus Space, Now Vision, BugBiome and Puralink. No bounces or
+                replies yet.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-ink/75">
-                The Upwork listing is drafted and will be checked right before it posts. A matching
-                offer section for the site is being prepared as a preview only. Nothing on the site
-                goes live until you say so.
+                The /pitch-deck page is live on perpixel.agency. The Upwork catalog listing is
+                published.
               </p>
             </article>
 
@@ -308,14 +309,14 @@ export default function PlaybookShowcase() {
                   Store fix in 5 days, and a launch page in 72 hours
                 </h4>
                 <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
-                  Paying client · Being built
+                  Paying client · Drafted, not public
                 </span>
               </div>
               <p className="mt-4 text-sm leading-relaxed text-ink/75">
-                Two more productised offers, approved to be built alongside the deck offer: a store
-                fix delivered in five days, and a launch page delivered in 72 hours. Packaging,
-                prices and site treatment are in progress. They are not live, and no one has been
-                sold these yet.
+                Both offers are drafted and not public. The store fix is $849 for design only,
+                $1,399 with the Shopify build, and $349 per extra page. The launch page in 72 hours
+                is $699 for design, $1,149 for design and build, and +$200 for a rush. No one has
+                been sold these yet.
               </p>
             </article>
           </div>
@@ -440,14 +441,14 @@ export default function PlaybookShowcase() {
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <h4 className="font-serif text-3xl leading-none">NGO free-website offer</h4>
                 <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
-                  Proof · Drafts ready
+                  Proof · 11 sent
                 </span>
               </div>
               <p className="mt-4 text-sm leading-relaxed text-ink/75">
                 A path to real, credited work. The NGO pays only for domain and hosting. In return,
                 the site carries a &ldquo;Designed and built by PerPixel&rdquo; credit, and we get a
-                case study. Drafts are ready for 11 NGOs — 8 in India and 3 in the UK — and are
-                waiting for approval. Nothing has been sent.
+                case study. The 11 emails — 8 in India and 3 in the UK — went out at 3:02 PM IST.
+                No bounces. Nothing back yet.
               </p>
             </article>
 
@@ -542,7 +543,7 @@ export default function PlaybookShowcase() {
             <p className="mt-6 text-xs leading-relaxed text-ink/55">
               Figures come from the Outreach tab of the lead tracker, the create@ Gmail sent and
               inbox folders, the 300-contact send logs, the 18-name deck list, the 42-row studio
-              list, the 11 NGO drafts, and the live deck send log. {AS_OF}
+              list, the 11 NGO emails, and the deck send log. {AS_OF}
             </p>
           </div>
         </div>

@@ -737,7 +737,7 @@ export const PIPELINE_STAGES = [
 export const PUBLISHED_FLOORS =
   "Published starting prices, on the public site: 10-Day Launch Sprint from $4,500 (10 working days), Brand & Web System from $15,000 (6–10 weeks), and Motion & Editorial retainer from $2,500/month with a three-month minimum.";
 
-export const AS_OF = "As of 2:38 PM IST, 3 December 2026 (Asia/Calcutta).";
+export const AS_OF = "As of 3:14 PM IST, 3 December 2026 (Asia/Calcutta).";
 
 export const THREE_GOALS = [
   {
@@ -763,7 +763,7 @@ export const HEADLINE_STATS = [
   { figure: "0", label: "Won deals on the lead tracker" },
   { figure: "1", label: "Live client work: PixieKat" },
   { figure: "1", label: "Referral agreed in writing: Bristm" },
-  { figure: "10/18", label: "Deck emails sent, as of 2:38 PM IST" },
+  { figure: "18/18", label: "Deck emails sent, as of 3:14 PM IST" },
 ] as const;
 
 export const HOW_TO_USE = [
@@ -802,7 +802,7 @@ export const STRATEGIES = [
     name: "Upwork and the daily shortlist",
     goal: "Paying client",
     status: "Running",
-    done: "Deck listing not posted yet.",
+    done: "Catalog listing “72-Hour Pitch Deck Redesign” is published.",
   },
   {
     num: "03",
@@ -822,15 +822,15 @@ export const STRATEGIES = [
     num: "05",
     name: "Pitch deck rescue, 72 hours",
     goal: "Paying client",
-    status: "Sending today",
-    done: "10 of 18 emailed. Listing in preview.",
+    status: "18 of 18 sent",
+    done: "No bounces or replies yet. /pitch-deck is live. Upwork listing is published.",
   },
   {
     num: "06",
     name: "Store fix in 5 days, launch page in 72 hours",
     goal: "Paying client",
-    status: "Being built",
-    done: "Not live yet.",
+    status: "Drafted, not public",
+    done: "Store fix $849 / $1,399 / $349 extra page. Launch page $699 / $1,149 / +$200 rush.",
   },
   {
     num: "07",
@@ -850,8 +850,8 @@ export const STRATEGIES = [
     num: "09",
     name: "NGO free-website offer",
     goal: "Proof",
-    status: "Drafts ready",
-    done: "11 drafts (8 India, 3 UK). Nothing sent.",
+    status: "11 sent",
+    done: "Sent at 3:02 PM IST. No bounces. Nothing back yet.",
   },
   {
     num: "10",
@@ -871,9 +871,9 @@ export const COLD_STATS = [
 
 export const DECK_STATS = [
   { figure: "18", label: "Funded startups on the target list" },
-  { figure: "10", label: "Emailed as of 2:38 PM IST today" },
-  { figure: "8", label: "Still going out, if sends continue" },
-  { figure: "0", label: "Replies so far, in progress to watch" },
+  { figure: "18", label: "Emailed: 3 on 2 Dec, 15 on 3 Dec" },
+  { figure: "0", label: "Bounces so far" },
+  { figure: "0", label: "Replies so far" },
 ] as const;
 
 export const PILOT_OFFERS = [
@@ -977,19 +977,19 @@ export const NEXT_PLAN_PHASES = [
     badge: "WHAT'S NEXT",
     title: "From the 3 Dec note",
     objective:
-      "As of 2:38 PM IST, 3 December 2026. Moving numbers are in progress. This is not a final score.",
-    kpi: "0 won on the tracker. 8 deck emails still to go. Nothing from the NGO or studio lists has been sent.",
+      "As of 3:14 PM IST, 3 December 2026. The deck emails and the NGO emails have gone out. The 42-studio list has not.",
+    kpi: "0 won on the tracker. Deck emails 18 of 18 sent, no replies yet. NGO emails 11 sent, nothing back yet.",
     tasks: [
       {
         id: "n1",
-        title: "Finish the remaining deck emails",
+        title: "Watch the deck inbox",
         detail:
-          "8 of the 18 were still to go as of 2:38 PM IST. Then watch the inbox for replies and bounces.",
+          "18 of 18 were sent by 2:49 PM IST. No bounces or replies yet.",
       },
       {
         id: "n2",
-        title: "The 11 NGO drafts are ready for approval",
-        detail: "Send nothing without that approval.",
+        title: "Watch the NGO inbox",
+        detail: "11 emails went out at 3:02 PM IST. No bounces. Nothing back yet.",
       },
       {
         id: "n3",
@@ -998,13 +998,9 @@ export const NEXT_PLAN_PHASES = [
       },
       {
         id: "n4",
-        title: "Bring the Upwork deck listing for a final check",
-        detail: "Then recheck that listings are live before applying.",
-      },
-      {
-        id: "n5",
-        title: "Build the store-fix and launch-page offers",
-        detail: "Keep the site offer section as a preview only. Do not merge it live.",
+        title: "The Upwork deck listing is published",
+        detail:
+          "“72-Hour Pitch Deck Redesign”: Starter $399, Standard $599, Premium $799 (2 days). Extra slide $35. Rush $200. Recheck that a listing is live before any new application.",
       },
     ],
   },
