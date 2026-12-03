@@ -52,7 +52,7 @@ export default function PlaybookPage() {
           <Reveal delay={60} className="mt-10 grid gap-8 lg:grid-cols-12">
             <p className="max-w-[54ch] text-base leading-relaxed text-ink/75 lg:col-span-5">
               A plain record of every experiment PerPixel is running, what has actually been done,
-              and what comes next. Figures are as of 2:38 PM IST on 3 December 2026. PixieKat is
+              and what comes next. Figures are as of 3:14 PM IST on 3 December 2026. PixieKat is
               the only live client project.
             </p>
 
