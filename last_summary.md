@@ -1,3 +1,7 @@
+# Latest tasks — Pitch deck is live, and the 3 Dec playbook note
+
+Pitch deck rescue shipped on main as `063c06f` (PR #5). Production `https://www.perpixel.agency/pitch-deck` returned 200, and the homepage cue opened that page.
+
 # Latest task — Full 3 Dec strategy in the playbook
 
 ## Changed
