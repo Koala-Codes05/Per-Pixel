@@ -1,25 +1,24 @@
-# Latest task — 3 Dec 2026 strategy in the playbook
+# Latest task — Full 3 Dec strategy in the playbook
 
 ## Changed
 
-- Rebuilt the opening of the playbook around the 3 Dec 2026 strategy: the three-goal rule, each named strategy with a goal and status, the agency and studio pilot prices, lead sources, NGO free sites, subcontracting, and emergency offers.
-- Pilot prices are landing page ₹55,000 ($850), campaign creative pack ₹45,000 ($700), small UI/UX assignment ₹65,000 ($1,000), and pitch deck $399 or $599. Each has two revision rounds and editable files. Development and copy are extra.
-- PixieKat stays the only live client work. The page does not suggest a call. Research chapters stay labelled as research. The route is still unlinked, `noindex, nofollow`, and disallowed in `robots.txt`.
+- Replaced the short strategy section with the full 3 Dec 2026 note, as of 2:38 PM IST: each strategy’s goal tag, status, and what has been done, plus the recorded numbers and partner details.
+- Headline figures are 300 first-touch emails, 13 permanent bounces, 0 won, PixieKat as the only live client project, Bristm as the written referral, and 10 of 18 deck emails sent.
+- The route stays unlinked, `noindex, nofollow`, and disallowed in `robots.txt`. Research chapters stay labelled as research.
 
 ## Relevant files
 
-- `src/app/(site)/playbook/page.tsx`
-- `src/components/playbook/PlaybookShowcase.tsx`
 - `src/components/playbook/playbook-data.ts`
+- `src/components/playbook/PlaybookShowcase.tsx`
+- `src/app/(site)/playbook/page.tsx`
 - `docs/playbook/README.md`
 - `memory.md`
 
 ## Verification
 
-- ESLint on the playbook files passed.
 - `npm run build` passed.
-- `next start` on port 3010: `/playbook` returned 200 and included the three goals, the four pilot prices, NGO free sites, subcontracting, PixieKat, and the no-call line. The homepage had no `/playbook` link. `/robots.txt` disallows `/playbook`. `/sitemap.xml` returned 404.
+- `next start` on port 3011: `/playbook` returned 200 and included the cold-outreach counts, Bristm, CartCoders, CodeBulls, Ceptrix, the pilot prices, the deck rush and extra-slide prices, the 42-studio list, the 11 NGO drafts, and the named next steps. The homepage had no `/playbook` link. `/robots.txt` disallows `/playbook`.
 
 ## Current state and next step
 
-- Open a preview pull request. Do not merge it.
+- This stays on the existing preview pull request. Do not merge it.

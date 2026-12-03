@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import PlaybookShowcase from "@/components/playbook/PlaybookShowcase";
-import { HOW_TO_USE } from "@/components/playbook/playbook-data";
+import { HEADLINE_STATS, HOW_TO_USE } from "@/components/playbook/playbook-data";
 
 export const metadata: Metadata = {
   title: "Internal growth playbook",
@@ -51,28 +51,18 @@ export default function PlaybookPage() {
 
           <Reveal delay={60} className="mt-10 grid gap-8 lg:grid-cols-12">
             <p className="max-w-[54ch] text-base leading-relaxed text-ink/75 lg:col-span-5">
-              The 3 Dec 2026 strategy is the rule for what we chase. A piece of work has to earn a
-              paying client, a repeatable partner relationship, or credible proof of delivery.
-              PixieKat is the only live client work.
+              A plain record of every experiment PerPixel is running, what has actually been done,
+              and what comes next. Figures are as of 2:38 PM IST on 3 December 2026. PixieKat is
+              the only live client project.
             </p>
 
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:col-span-7">
-              <div className="rounded-card bg-blush p-5">
-                <p className="font-serif text-4xl leading-none">3</p>
-                <p className="mt-2 text-xs text-ink/70">Goals a piece of work must serve</p>
-              </div>
-              <div className="rounded-card bg-butter p-5">
-                <p className="font-serif text-4xl leading-none">₹55k</p>
-                <p className="mt-2 text-xs text-ink/70">Landing page pilot, $850</p>
-              </div>
-              <div className="rounded-card bg-sage p-5">
-                <p className="font-serif text-4xl leading-none">$399</p>
-                <p className="mt-2 text-xs text-ink/70">Pitch deck, or $599</p>
-              </div>
-              <div className="rounded-card border border-line bg-white p-5">
-                <p className="font-serif text-4xl leading-none">1</p>
-                <p className="mt-2 text-xs text-ink/70">Live client store: PixieKat</p>
-              </div>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:col-span-7">
+              {HEADLINE_STATS.map((item) => (
+                <div key={item.label} className="rounded-card border border-line bg-white p-5">
+                  <p className="font-serif text-4xl leading-none">{item.figure}</p>
+                  <p className="mt-2 text-xs text-ink/70">{item.label}</p>
+                </div>
+              ))}
             </div>
           </Reveal>
 

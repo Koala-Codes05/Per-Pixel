@@ -12,4 +12,4 @@ Open it at `/playbook` on a local or deployed site. The page metadata is `noinde
 
 Competitor screenshots used by the dossier are in `public/research/shots/`. Longer research notes stay in `research/`.
 
-Read "How to use this" and the 3 Dec 2026 strategy before the studio research. Channel shares, close rates, and the market price bands are October 2026 research, not PerPixel results. The pilot prices in the strategy are separate from the public offers: landing page ₹55,000 ($850), campaign creative pack ₹45,000 ($700), small UI/UX assignment ₹65,000 ($1,000), and pitch deck $399 or $599.
+Read "How to use this" and "Where things stand" before the studio research. That section is the 3 Dec 2026 note: each strategy’s goal, status, and what has been done. Channel shares and the market price bands later on the page are October 2026 research, not these results.

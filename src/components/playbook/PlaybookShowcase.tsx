@@ -8,14 +8,19 @@ import {
   CASE_STUDY_ANATOMY,
   CASE_STUDY_BLUEPRINTS,
   DELIVERABLE_PRICING,
+  AS_OF,
+  COLD_STATS,
+  DECK_STATS,
+  DIAGNOSIS,
   NEXT_PLAN_PHASES,
+  PARTNERS,
   PILOT_OFFERS,
-  PILOT_TERMS,
   PIPELINE_STAGES,
   PUBLISHED_FLOORS,
   SITE_CRITIQUES,
   STRATEGIES,
   STUDIOS,
+  SUBCONTRACT_COUNTS,
   THREE_GOALS,
 } from "./playbook-data";
 
@@ -148,15 +153,15 @@ export default function PlaybookShowcase() {
           <div className="flex flex-wrap items-end justify-between gap-6 border-b border-line pb-8">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/50">
-                01 / Strategy · 3 Dec 2026
+                01 / Where things stand · 3 Dec 2026
               </p>
               <h2 className="mt-3 font-serif text-[clamp(2.6rem,6vw,5.2rem)] leading-[0.92] tracking-[-0.03em]">
-                Three goals, then the work.
+                Every experiment, and what has been done.
               </h2>
             </div>
             <p className="max-w-[48ch] text-sm leading-relaxed text-ink/70">
-              This is the 3 Dec 2026 strategy. The studio studies later in the page are research.
-              They do not add clients, prices, or results.
+              {AS_OF} The studio studies later in the page are research. They are not these
+              results.
             </p>
           </div>
 
@@ -171,70 +176,375 @@ export default function PlaybookShowcase() {
               </article>
             ))}
           </div>
+          <p className="mt-4 max-w-[68ch] text-sm leading-relaxed text-ink/70">
+            This is the filter for everything below. Each strategy is tagged with the goal it
+            serves. Anything that serves none of the three should be dropped.
+          </p>
 
-          <div className="mt-8 grid gap-5 md:grid-cols-2">
+          <div className="mt-10 grid gap-5 md:grid-cols-2">
             {STRATEGIES.map((item) => (
               <article key={item.num} className="rounded-card border border-line bg-white/80 p-6">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink/50">
-                  {item.num}
-                </p>
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink/50">
+                    {item.num}
+                  </p>
+                  <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold text-ink">
+                    {item.goal}
+                  </span>
+                </div>
                 <h3 className="mt-3 font-serif text-3xl leading-none tracking-[-0.02em]">
                   {item.name}
                 </h3>
                 <p className="mt-4 text-sm leading-relaxed text-ink/80">
-                  <strong>Goal. </strong>
-                  {item.goal}
-                </p>
-                <p className="mt-2 text-sm leading-relaxed text-ink/70">
                   <strong>Status. </strong>
                   {item.status}
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-ink/70">
+                  <strong>Done so far. </strong>
+                  {item.done}
                 </p>
               </article>
             ))}
           </div>
 
-          <div className="mt-8 grid gap-6 lg:grid-cols-12">
-            <div className="grid gap-3 sm:grid-cols-2 lg:col-span-7">
-              {PILOT_OFFERS.map((offer) => (
-                <article key={offer.name} className="rounded-card border border-line bg-white p-5">
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-ink/50">
-                    Pilot
-                  </p>
-                  <h3 className="mt-2 font-serif text-2xl leading-none">{offer.name}</h3>
-                  <p className="mt-3 font-serif text-3xl leading-none">{offer.price}</p>
-                </article>
-              ))}
-            </div>
-            <article className="rounded-card bg-ink p-6 text-paper lg:col-span-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-coral">
-                On every pilot
+          <div className="mt-16 border-t border-line pt-12">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/50">
+              Goal 01 · A paying client
+            </p>
+            <h3 className="mt-3 font-serif text-4xl leading-none">Finding paid work.</h3>
+            <p className="mt-3 max-w-[62ch] text-sm leading-relaxed text-ink/70">
+              Cold email, Upwork, and offers that are easy to say yes to.
+            </p>
+
+            <article className="mt-8 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">The 300-contact cold outreach</h4>
+                <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
+                  Paying client · Queue empty
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                Three batches of 100 personalised first-touch emails went out from
+                create@perpixel.agency, weekday mornings, from 23 November to 2 December 2026. The
+                queue is now empty. An earlier count of three bounces was incomplete. Gmail and the
+                Outreach tab both show 13 permanent failures from this 300.
               </p>
-              <ul className="mt-4 space-y-3 text-sm leading-relaxed">
-                {PILOT_TERMS.map((term) => (
-                  <li key={term}>{term}</li>
+              <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+                {COLD_STATS.map((item) => (
+                  <div key={item.label} className="rounded-xl bg-word-pale/70 p-4">
+                    <p className="font-serif text-3xl leading-none">{item.figure}</p>
+                    <p className="mt-2 text-xs text-ink/70">{item.label}</p>
+                  </div>
                 ))}
-              </ul>
-              <p className="mt-4 text-xs leading-relaxed text-paper/75">
-                Reply by email or chat. Do not ask for a call, and do not offer one.
+              </div>
+              <p className="mt-6 text-sm leading-relaxed text-ink/75">
+                The Outreach tab lists 10 rows marked as a reply (7 in conversation, 2 forwarded, 1
+                replied) and 3 marked not pursuing, including a polite no from Leezu&apos;s on 23
+                Nov. Several of those conversations began before this 300. Auto-replies and support
+                tickets are not counted as interest.
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-ink/75">
+                The 10:30 weekday run had nothing left to send on 3 Dec, and today&apos;s volume
+                report was not produced. Watching the inbox for late replies and bounces continues.
+                Volume alone has not produced a paying client.
+              </p>
+            </article>
+
+            <article className="mt-5 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">Upwork and the daily shortlist</h4>
+                <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
+                  Paying client · Running
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                Chief Hand scans new Upwork jobs each weekday and sends a shortlist of the ones
+                that fit. A freelancer account is connected. As of the 2 December scan, that
+                connected account had 0 Connects, so applications have to go out from the second
+                account, which has Connects. Those scans recorded no proposals submitted and no
+                Connects spent. A productised pitch-deck listing is written and waiting for a final
+                check before it is posted. Existing listings should be rechecked as live before any
+                new application goes out.
+              </p>
+            </article>
+
+            <article className="mt-5 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">Pitch deck rescue, in 72 hours</h4>
+                <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
+                  Paying client · Sending today
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                A productised emergency offer for recently funded startups: one sample slide first,
+                then a full redesign in 72 hours, two revision rounds, and editable files. The
+                founder supplies the content. We do not invent claims. Starter is $399 (up to 10
+                slides). Standard is $599 (up to 15). A 48-hour rush is +$200, and extra slides are
+                +$35 each.
+              </p>
+              <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+                {DECK_STATS.map((item) => (
+                  <div key={item.label} className="rounded-xl bg-sage/70 p-4">
+                    <p className="font-serif text-3xl leading-none">{item.figure}</p>
+                    <p className="mt-2 text-xs text-ink/70">{item.label}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-6 text-sm leading-relaxed text-ink/75">
+                Already sent. 2 Dec, evening IST: Folsom AI, Derive and HEAT. 3 Dec, from 2:29 PM
+                IST: Veridox, Vuon, Hardshell, Caelus Space, Now Vision, BugBiome and Puralink. The
+                remaining 8 were still going out while this note was written.
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-ink/75">
+                The Upwork listing is drafted and will be checked right before it posts. A matching
+                offer section for the site is being prepared as a preview only. Nothing on the site
+                goes live until you say so.
+              </p>
+            </article>
+
+            <article className="mt-5 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">
+                  Store fix in 5 days, and a launch page in 72 hours
+                </h4>
+                <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
+                  Paying client · Being built
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                Two more productised offers, approved to be built alongside the deck offer: a store
+                fix delivered in five days, and a launch page delivered in 72 hours. Packaging,
+                prices and site treatment are in progress. They are not live, and no one has been
+                sold these yet.
               </p>
             </article>
           </div>
 
-          <article className="mt-8 rounded-card bg-sage p-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink/55">
-              Live client work
+          <div className="mt-16 border-t border-line pt-12">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/50">
+              Goal 02 · A repeatable partner
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-ink/80">
-              PixieKat is the only live client work. It is the gaming top-up store at{" "}
-              <a
-                href="https://www.pixiekat.store"
-                className="font-medium text-ink underline decoration-ink/30 underline-offset-2"
-              >
-                pixiekat.store
-              </a>
-              . The 3 Dec note does not add another live client, a usage number, or a testimonial.
+            <h3 className="mt-3 font-serif text-4xl leading-none">Partners, starting with a pilot.</h3>
+            <p className="mt-3 max-w-[62ch] text-sm leading-relaxed text-ink/70">
+              Agencies and studios are offered a paid pilot first. White-label or overflow work
+              comes after that goes well.
             </p>
-          </article>
+            <article className="mt-8 rounded-card bg-ink p-6 text-paper md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">The pilot-first rule</h4>
+                <span className="rounded-full bg-coral px-3 py-1 text-[11px] font-semibold text-ink">
+                  Partner · Prices set
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-paper/80">
+                We no longer open with a long-term white-label deal. The first ask is one paid
+                pilot, with scope, deadline and payment agreed in writing. Each pilot includes
+                clearly defined deliverables, two revision rounds and editable Figma or source
+                files. Development, copywriting and extra requests are charged separately. The
+                prices position PerPixel as a professional boutique studio, not a low-cost
+                freelancer. Both one-pagers, for agencies and for larger studios, now carry these
+                final prices.
+              </p>
+              <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                {PILOT_OFFERS.map((offer) => (
+                  <div key={offer.name} className="rounded-xl bg-paper/10 p-4">
+                    <p className="text-sm font-medium">{offer.name}</p>
+                    <p className="mt-2 font-serif text-3xl leading-none">{offer.price}</p>
+                    <p className="mt-2 text-xs text-paper/70">
+                      {offer.alt}
+                      {offer.note ? ` · ${offer.note}` : ""}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </article>
+
+            <div className="mt-5 grid gap-5">
+              {PARTNERS.map((partner) => (
+                <article key={partner.name} className="rounded-card border border-line bg-white p-6">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <h4 className="font-serif text-3xl leading-none">{partner.name}</h4>
+                    <span className="rounded-full bg-sage px-3 py-1 text-[11px] font-semibold">
+                      {partner.status}
+                    </span>
+                  </div>
+                  <p className="mt-4 text-sm leading-relaxed text-ink/75">{partner.detail}</p>
+                </article>
+              ))}
+            </div>
+            <p className="mt-4 text-sm leading-relaxed text-ink/70">
+              CarryUp had an earlier conversation. A follow-up went out on 2 Dec. Rishi Jain replied
+              on 28 Nov to a referral outline. Leezu&apos;s sent a polite no on 23 Nov. Auto-replies
+              are not treated as interest.
+            </p>
+
+            <article className="mt-8 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">
+                  Subcontracting for larger studios
+                </h4>
+                <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
+                  Partner · For review
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                The list and plan are finished. Every row is still marked &ldquo;not
+                contacted.&rdquo; The plan sets out a pilot-led pitch and terms. The top five to
+                approach first are Output, Tactik, Airborne Studio, Charís Creative and Chapter
+                Plus. Nobody on this list will be contacted until both files have been reviewed.
+              </p>
+              <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-5">
+                {SUBCONTRACT_COUNTS.map((item) => (
+                  <div key={item.label} className="rounded-xl bg-word-pale/70 p-4">
+                    <p className="font-serif text-3xl leading-none">{item.figure}</p>
+                    <p className="mt-2 text-xs text-ink/70">{item.label}</p>
+                  </div>
+                ))}
+              </div>
+            </article>
+          </div>
+
+          <div className="mt-16 border-t border-line pt-12">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/50">
+              Goal 03, and tighter lead sources
+            </p>
+            <h3 className="mt-3 font-serif text-4xl leading-none">Proof, and who we target next.</h3>
+            <p className="mt-3 max-w-[62ch] text-sm leading-relaxed text-ink/70">
+              More credited work, and leads with a clear reason to buy.
+            </p>
+
+            <article className="mt-8 rounded-card bg-sage p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">What we can show today</h4>
+                <span className="rounded-full bg-white px-3 py-1 text-[11px] font-semibold">
+                  Proof · Clear rule
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/80">
+                PixieKat, a gaming top-up store at{" "}
+                <a
+                  href="https://www.pixiekat.store"
+                  className="font-medium underline decoration-ink/30 underline-offset-2"
+                >
+                  pixiekat.store
+                </a>
+                , is the only live client work. The Studio Showcase in Figma is concept work, not a
+                client project, and must always be labelled that way. The lead tracker&apos;s won
+                count is 0. This is why some prospects hesitate, and why Ceptrix asked for projects
+                they could actually look at. We do not invent clients, metrics or testimonials to
+                fill the gap.
+              </p>
+            </article>
+
+            <article className="mt-5 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">NGO free-website offer</h4>
+                <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
+                  Proof · Drafts ready
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                A path to real, credited work. The NGO pays only for domain and hosting. In return,
+                the site carries a &ldquo;Designed and built by PerPixel&rdquo; credit, and we get a
+                case study. Drafts are ready for 11 NGOs — 8 in India and 3 in the UK — and are
+                waiting for approval. Nothing has been sent.
+              </p>
+            </article>
+
+            <article className="mt-5 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">Ad-spend leads</h4>
+                <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
+                  Paying client · Starts 3 Dec
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                From 3 December, Chief Hand is to find brands that are already spending on
+                advertising — through the Meta Ad Library, Google Ads Transparency Center, LinkedIn
+                and similar — whose landing page, store or brand is weak enough that the spend is
+                being wasted. These sit in their own &ldquo;Ad-spend leads&rdquo; section of the
+                daily digest. No one from this source is contacted until the picks have been
+                reviewed. A 3 December digest in this new format has not been seen yet, so
+                today&apos;s count is in progress.
+              </p>
+            </article>
+
+            <article className="mt-5 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">New marketing-hire leads</h4>
+                <span className="rounded-full bg-butter px-3 py-1 text-[11px] font-semibold">
+                  Paying client · Starts 3 Dec
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                Also starting 3 December: startups that hired a Head of Marketing, Growth, Brand or
+                Content 2 to 6 weeks ago, at companies with no in-house design team. The pitch is a
+                fixed three-week creative execution sprint, to help that person clear a backlog.
+                These go in a separate &ldquo;New marketing hire leads&rdquo; section of the daily
+                digest. Chief Hand confirmed the setup on the evening of 2 December. Same rule:
+                review first, and contact no one from the digest alone. Today&apos;s first section
+                has not been seen yet.
+              </p>
+            </article>
+
+            <article className="mt-5 rounded-card border border-line bg-white p-6 md:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h4 className="font-serif text-3xl leading-none">
+                  Also on the desk, not a growth experiment
+                </h4>
+                <span className="rounded-full bg-word-pale px-3 py-1 text-[11px] font-semibold">
+                  Paying client · Tracked separately
+                </span>
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-ink/75">
+                Formal bids and named conversations continue alongside the experiments in this note.
+                CORDEX has been submitted and is awaiting a reply. HAC is on hold, with a 15
+                December deadline. A CODESRIA proposal is due 4 December. SNP and Himal drafts are
+                waiting to be sent. These are real opportunities, but they are not a repeatable
+                acquisition channel on their own, so they stay off the strategy list above.
+              </p>
+            </article>
+          </div>
+
+          <div className="mt-16 border-t border-line pt-12">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/50">
+              What was going wrong, and the fix
+            </p>
+            <h3 className="mt-3 font-serif text-4xl leading-none">Diagnosis.</h3>
+            <p className="mt-3 max-w-[62ch] text-sm leading-relaxed text-ink/70">
+              The work was real. It was aimed too wide, asked for too much too soon, and had too
+              little finished work behind it.
+            </p>
+            <div className="mt-8 grid gap-4 md:grid-cols-3">
+              {DIAGNOSIS.map((item) => (
+                <article key={item.n} className="rounded-card border border-line bg-white p-5">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink/45">
+                    {item.n}
+                  </p>
+                  <h4 className="mt-3 font-serif text-2xl leading-tight">{item.title}</h4>
+                  <p className="mt-3 text-xs leading-relaxed text-ink/75">{item.body}</p>
+                </article>
+              ))}
+            </div>
+            <div className="mt-6 grid gap-3 md:grid-cols-2">
+              {[
+                ["Pilot-first, with set prices", "Four scoped pilots, boutique pricing, two revisions and editable files. Development and copy are extra."],
+                ["Productised emergency work", "A deck in 72 hours, a store fix in 5 days, and a launch page in 72 hours, so the yes is small and clear."],
+                ["Tighter lead sources", "Ad-spend brands with a weak site, and new marketing hires who need a three-week sprint."],
+                ["A path to more proof", "The NGO offer is designed to produce credited, real sites. Concept work stays labelled as concept work."],
+              ].map(([title, body]) => (
+                <article key={title} className="rounded-card bg-butter/70 p-5">
+                  <h4 className="font-serif text-2xl leading-tight">{title}</h4>
+                  <p className="mt-2 text-xs leading-relaxed text-ink/75">{body}</p>
+                </article>
+              ))}
+            </div>
+            <p className="mt-6 text-xs leading-relaxed text-ink/55">
+              Figures come from the Outreach tab of the lead tracker, the create@ Gmail sent and
+              inbox folders, the 300-contact send logs, the 18-name deck list, the 42-row studio
+              list, the 11 NGO drafts, and the live deck send log. {AS_OF}
+            </p>
+          </div>
         </div>
       </section>
 
@@ -974,8 +1284,8 @@ export default function PlaybookShowcase() {
               </h2>
             </div>
             <p className="max-w-[48ch] text-sm leading-relaxed text-ink/70">
-              PixieKat is the only live client work. Anything else on the site that is not that
-              store is not a second live client.
+              PixieKat is the only live client project. The Studio Showcase in Figma is concept
+              work and must be labelled that way. The tracker’s won count is 0.
             </p>
           </div>
 
@@ -1047,14 +1357,6 @@ export default function PlaybookShowcase() {
                         className="rounded-full bg-ink px-4 py-2 text-xs font-medium text-paper transition-colors hover:bg-coral hover:text-ink"
                       >
                         {bp.linkLabel}
-                      </Link>
-                    ) : null}
-                    {"secondaryHref" in bp && bp.secondaryHref ? (
-                      <Link
-                        href={bp.secondaryHref}
-                        className="rounded-full border border-ink px-4 py-2 text-xs font-medium text-ink hover:bg-ink hover:text-paper"
-                      >
-                        {"secondaryLabel" in bp ? bp.secondaryLabel : "Open related work"}
                       </Link>
                     ) : null}
                   </div>
@@ -1156,8 +1458,8 @@ export default function PlaybookShowcase() {
             <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6">
               <p className="max-w-[46ch] text-xs leading-relaxed text-ink/60">
                 Checks stay in this browser tab. Refreshing clears them. Do not invent clients,
-                metrics, or testimonials. Concept work stays labelled concept work. PixieKat is the
-                live client store. Do not ask for a call.
+                metrics, or testimonials. The Studio Showcase stays labelled concept work. PixieKat
+                is the only live client project.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link

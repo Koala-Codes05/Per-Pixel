@@ -737,184 +737,308 @@ export const PIPELINE_STAGES = [
 export const PUBLISHED_FLOORS =
   "Published starting prices, on the public site: 10-Day Launch Sprint from $4,500 (10 working days), Brand & Web System from $15,000 (6–10 weeks), and Motion & Editorial retainer from $2,500/month with a three-month minimum.";
 
+export const AS_OF = "As of 2:38 PM IST, 3 December 2026 (Asia/Calcutta).";
+
 export const THREE_GOALS = [
-  { n: "01", name: "A paying client", detail: "The work is paid." },
-  { n: "02", name: "A repeatable partner relationship", detail: "The relationship can send work again." },
-  { n: "03", name: "Credible proof of delivery", detail: "We can show that we delivered the work." },
+  {
+    n: "01",
+    name: "A paying client",
+    detail: "Someone pays for a scoped piece of work. Pilots, productised offers and freelance jobs all count.",
+  },
+  {
+    n: "02",
+    name: "A repeatable partner",
+    detail: "A studio or agency that sends work more than once, after a paid pilot goes well.",
+  },
+  {
+    n: "03",
+    name: "Credible proof",
+    detail: "Finished work we can show by name. PixieKat is the only live client project today.",
+  },
+] as const;
+
+export const HEADLINE_STATS = [
+  { figure: "300", label: "First-touch emails sent, 23 Nov–2 Dec" },
+  { figure: "13", label: "Permanent bounces in that 300" },
+  { figure: "0", label: "Won deals on the lead tracker" },
+  { figure: "1", label: "Live client work: PixieKat" },
+  { figure: "1", label: "Referral agreed in writing: Bristm" },
+  { figure: "10/18", label: "Deck emails sent, as of 2:38 PM IST" },
 ] as const;
 
 export const HOW_TO_USE = [
   {
     n: "01",
-    title: "Check the three goals",
-    body: "Before chasing a lead, it has to serve a paying client, a repeatable partner relationship, or credible proof of delivery.",
+    title: "Use the filter",
+    body: "Every experiment should move PerPixel towards a paying client, a repeatable partner relationship, or credible proof of delivery. Anything that serves none of the three should be dropped.",
   },
   {
     n: "02",
-    title: "Agencies and studios",
-    body: "Start with a pilot. Use the prices in this note. Each pilot includes two revision rounds and editable files. Development and copy are extra.",
+    title: "Read the status",
+    body: "Each strategy below has the goal it serves, the status as of this note, and what has actually been done. Figures that are still moving are marked in progress.",
   },
   {
     n: "03",
-    title: "Where leads come from",
-    body: "The lead sources in the 3 Dec 2026 strategy are ad spend and new marketing hires.",
+    title: "Research comes after",
+    body: "The studio studies, site notes and market price bands later on this page are October 2026 research. They are not these results.",
   },
   {
     n: "04",
-    title: "The other strategies",
-    body: "NGO free sites, subcontracting, and the emergency offers are part of the same note. Do not add clients or numbers that are not written there.",
-  },
-  {
-    n: "05",
-    title: "How we reply",
-    body: "Stay in email or chat. Do not ask for a call. Do not offer a call.",
+    title: "Do not fill the gap",
+    body: "PixieKat is the only live client project. The Studio Showcase is concept work. The lead tracker’s won count is 0. Do not invent clients, metrics or testimonials.",
   },
 ] as const;
 
 export const STRATEGIES = [
   {
     num: "01",
-    name: "Pilot-first, for agencies and studios",
-    goal: "Start with a small paid pilot instead of a full engagement.",
-    status: "Set in the 3 Dec 2026 strategy. The prices and terms are below. The note does not record how many pilots have been sold.",
+    name: "300-contact cold outreach",
+    goal: "Paying client",
+    status: "Queue empty",
+    done: "300 sent, 13 bounced.",
   },
   {
     num: "02",
-    name: "Lead sources",
-    goal: "Look for companies that are spending on ads, and companies that have just hired someone in marketing.",
-    status: "Named as the lead sources in the 3 Dec 2026 strategy. The note does not give a lead count.",
+    name: "Upwork and the daily shortlist",
+    goal: "Paying client",
+    status: "Running",
+    done: "Deck listing not posted yet.",
   },
   {
     num: "03",
-    name: "NGO free sites",
-    goal: "Make a site for an NGO at no charge.",
-    status: "Named in the 3 Dec 2026 strategy. No NGO is named, and no count is given.",
+    name: "Agency and studio pilots",
+    goal: "Partner",
+    status: "Active",
+    done: "Final prices on both one-pagers. Bristm agreed 30 Nov.",
   },
   {
     num: "04",
-    name: "Subcontracting",
-    goal: "Take work as a subcontractor.",
-    status: "Named in the 3 Dec 2026 strategy. The note does not set a rate.",
+    name: "Subcontracting for larger studios",
+    goal: "Partner",
+    status: "For review",
+    done: "42 studios listed, plan done, none contacted.",
   },
   {
     num: "05",
-    name: "Emergency offers",
-    goal: "Have a ready offer when the work is urgent.",
-    status: "Named in the 3 Dec 2026 strategy. The priced short offer written with the pilot list is the pitch deck, at $399 and $599.",
+    name: "Pitch deck rescue, 72 hours",
+    goal: "Paying client",
+    status: "Sending today",
+    done: "10 of 18 emailed. Listing in preview.",
+  },
+  {
+    num: "06",
+    name: "Store fix in 5 days, launch page in 72 hours",
+    goal: "Paying client",
+    status: "Being built",
+    done: "Not live yet.",
+  },
+  {
+    num: "07",
+    name: "Ad-spend leads",
+    goal: "Paying client",
+    status: "Starts 3 Dec",
+    done: "Chief Hand briefed. Digest in progress.",
+  },
+  {
+    num: "08",
+    name: "New marketing-hire sprint",
+    goal: "Paying client",
+    status: "Starts 3 Dec",
+    done: "Three-week creative sprint pitch.",
+  },
+  {
+    num: "09",
+    name: "NGO free-website offer",
+    goal: "Proof",
+    status: "Drafts ready",
+    done: "11 drafts (8 India, 3 UK). Nothing sent.",
+  },
+  {
+    num: "10",
+    name: "Portfolio proof",
+    goal: "Proof",
+    status: "Clear rule",
+    done: "PixieKat is live. The Showcase is concept work.",
   },
 ] as const;
 
-export const PILOT_OFFERS = [
-  { name: "Landing page", price: "₹55,000 ($850)" },
-  { name: "Campaign creative pack", price: "₹45,000 ($700)" },
-  { name: "Small UI/UX assignment", price: "₹65,000 ($1,000)" },
-  { name: "Pitch deck", price: "$399 / $599" },
+export const COLD_STATS = [
+  { figure: "300", label: "Unique first-touch emails sent" },
+  { figure: "13", label: "Permanent bounces, all inside the 300" },
+  { figure: "287", label: "Delivered, assuming the rest arrived" },
+  { figure: "0", label: "Left in the outreach queue today" },
 ] as const;
 
-export const PILOT_TERMS = [
-  "Two revision rounds.",
-  "Editable files are included.",
-  "Development is extra.",
-  "Copy is extra.",
+export const DECK_STATS = [
+  { figure: "18", label: "Funded startups on the target list" },
+  { figure: "10", label: "Emailed as of 2:38 PM IST today" },
+  { figure: "8", label: "Still going out, if sends continue" },
+  { figure: "0", label: "Replies so far, in progress to watch" },
+] as const;
+
+export const PILOT_OFFERS = [
+  { name: "Landing page design", price: "₹55,000", alt: "$850", note: "" },
+  { name: "Campaign creative pack", price: "₹45,000", alt: "$700", note: "" },
+  { name: "Small UI/UX assignment", price: "₹65,000", alt: "$1,000", note: "" },
+  { name: "Pitch deck redesign", price: "$399 / $599", alt: "10 or 15 slides", note: "In 72 hours" },
+] as const;
+
+export const PARTNERS = [
+  {
+    name: "Bristm",
+    status: "Agreed 30 Nov",
+    detail:
+      "On 30 Nov, Ravi Sharma wrote that the outline looked good and they were happy to move forward with a no-commission two-way referral: PerPixel refers Shopify and related build work; Bristm refers branding, identity, UI/UX, store design and motion. They would review the showcase file and keep PerPixel in mind. No referrals have been sent either way yet.",
+  },
+  {
+    name: "CartCoders",
+    status: "Reply sent",
+    detail:
+      "Kishan Mehta replied on 2 Dec, open to a partnership. The same day, a no-commission two-way referral offer, in the same shape as Bristm’s, went back from create@, asking which projects they would want sent over. Waiting on their next reply.",
+  },
+  {
+    name: "CodeBulls",
+    status: "NDA pending",
+    detail:
+      "A white-label Shopify and WordPress build team, so they can build sites from PerPixel designs. On 30 Nov they sent a mutual NDA. It is waiting on review and company details before anything goes back.",
+  },
+  {
+    name: "RemoteCMO / Ankit",
+    status: "Quiet",
+    detail: "No reply since 20 November. Still on the list. Not marked as a live partner.",
+  },
+  {
+    name: "Ceptrix",
+    status: "Proof gap",
+    detail:
+      "They asked for live work they could actually open. A Figma link did not show designs on their side. A request to send them Bristm’s portfolio under our name was declined. The alternative offered is to introduce Ceptrix to Bristm, and to make original PDP concepts. That decision is still outstanding.",
+  },
+] as const;
+
+export const SUBCONTRACT_COUNTS = [
+  { figure: "42", label: "Verified studios, each with a public email" },
+  { figure: "14", label: "United Kingdom" },
+  { figure: "12", label: "United States" },
+  { figure: "7", label: "Australia" },
+  { figure: "9", label: "India" },
+] as const;
+
+export const DIAGNOSIS = [
+  {
+    n: "01",
+    title: "A lot of email, not enough yeses",
+    body: "Three hundred personalised emails in eight weekdays is a serious effort. Thirteen addresses bounced, and the real conversations you can stand behind are still a short list. No new paying client has come from that push. The queue is now empty. Sending more of the same, without a tighter offer or a clearer reason to buy, is unlikely to change the result.",
+  },
+  {
+    n: "02",
+    title: "Proof is thin, and prospects notice",
+    body: "PixieKat is the only live client work we can name. The Studio Showcase is concept work. The tracker’s won count is 0. When Ceptrix asked for projects they could open, the gap was obvious. Until there are more finished, credited pieces, some conversations will stall no matter how careful the email is.",
+  },
+  {
+    n: "03",
+    title: "Partners were asked for a long-term deal first",
+    body: "Several agency conversations opened on white-label or open-ended referral terms. That is a large yes to ask of a studio that has not yet seen us deliver. The new rule is a paid pilot, with scope, deadline and payment agreed in writing. Overflow or white-label work is the next step after the pilot goes well, not the first ask.",
+  },
 ] as const;
 
 export const CASE_STUDY_BLUEPRINTS = [
   {
     tag: "LIVE CLIENT WORK",
-    title: "PixieKat, a gaming top-up store",
-    label: "Designed and built for a client",
+    title: "PixieKat",
+    label: "The only live client project",
     href: "/projects/pixiekat",
     linkLabel: "Open the PixieKat case study",
     image: "/projects/pixiekat/cover.webp",
     video: "",
-    problem: "A client needed a gaming top-up store designed and built, not a concept frame.",
-    strategy: "Branding and the store were done together: identity, the shop, and the build.",
-    deliverables: "The store is live at pixiekat.store. We do not have usage numbers or a testimonial.",
-    whyItSells: "This is the only live client work.",
+    problem: "A gaming top-up store at pixiekat.store is the only live client work we can name.",
+    strategy: "Show it by name. Do not invent clients, metrics or testimonials to fill the gap.",
+    deliverables: "The live store. The lead tracker’s won count is 0.",
+    whyItSells: "This is why some prospects hesitate, and why Ceptrix asked for projects they could actually look at.",
   },
   {
-    tag: "BUILT, NOW OFFLINE",
-    title: "Two Shopify themes",
-    label: "The business closed",
+    tag: "CONCEPT WORK",
+    title: "Studio Showcase",
+    label: "Must always be labelled concept work",
     href: "",
     linkLabel: "",
     image: "",
     video: "",
-    mediaNote: "No public page. Both themes are offline because that business closed.",
-    problem: "We built two Shopify themes for a client. That business later closed.",
-    strategy: "Say that plainly. Do not link to a store that is no longer online, and do not imply it is still trading.",
-    deliverables: "Two themes. No live URL. No testimonial.",
-    whyItSells: "It is real shipped work. It is not a live case study and it is not a quote from a client.",
-  },
-  {
-    tag: "CONCEPT WORK",
-    title: "The rest of the portfolio",
-    label: "Label every piece as concept work",
-    href: "/projects",
-    linkLabel: "Open the project index",
-    secondaryHref: "/projects/moove",
-    secondaryLabel: "Open Moove",
-    image: "/works/ghaslet/assets/bottle-trio.jpg",
-    video: "/works/offset/assets/videos/raw_07-liquid.mp4",
-    problem: "Moove, Sorso, Ghaslet, Dune, and the other studies on the site are concept work.",
-    strategy: "Keep the concept label on them. They show craft. They are not client results.",
-    deliverables: "Case-study pages and concept sites already on perpixel.agency.",
-    whyItSells: "Useful next to PixieKat when someone wants to see range. Not a substitute for a testimonial. We do not have one yet.",
-  },
-  {
-    tag: "STILL TO MAKE",
-    title: "A showcase file and honest case studies",
-    label: "The proof in front of open conversations",
-    href: "/projects/pixiekat",
-    linkLabel: "Start from the PixieKat case study",
-    image: "/projects/pixiekat/hero.webp",
-    video: "",
-    problem: "PixieKat is the only live client work. The 3 Dec 2026 strategy does not add another live client.",
-    strategy: "Send PixieKat when someone asks what we have shipped. Do not invent a second live client, a usage number, or a testimonial.",
-    deliverables: "The live store at pixiekat.store.",
-    whyItSells: "Credible proof of delivery, and nothing beyond what we can open.",
+    mediaNote: "In Figma. Not a client project.",
+    problem: "The Studio Showcase is concept work, not a client project.",
+    strategy: "Label it that way every time it is shown.",
+    deliverables: "A concept file. Not live client work.",
+    whyItSells: "It does not stand in for PixieKat.",
   },
 ] as const;
 
 export const NEXT_PLAN_PHASES = [
   {
     id: "next",
-    badge: "3 DEC 2026",
-    title: "What the strategy says to do",
+    badge: "WHAT'S NEXT",
+    title: "From the 3 Dec note",
     objective:
-      "Dated 3 Dec 2026. A piece of work has to serve a paying client, a repeatable partner relationship, or credible proof of delivery. Do not ask for a call.",
-    kpi: "PixieKat is the only live client work. No new win count is in this note.",
+      "As of 2:38 PM IST, 3 December 2026. Moving numbers are in progress. This is not a final score.",
+    kpi: "0 won on the tracker. 8 deck emails still to go. Nothing from the NGO or studio lists has been sent.",
     tasks: [
       {
         id: "n1",
-        title: "Use the three-goal rule",
-        detail: "Paying client, repeatable partner relationship, or credible proof of delivery.",
+        title: "Finish the remaining deck emails",
+        detail:
+          "8 of the 18 were still to go as of 2:38 PM IST. Then watch the inbox for replies and bounces.",
       },
       {
         id: "n2",
-        title: "Offer a pilot to agencies and studios",
-        detail:
-          "Landing page ₹55,000 ($850). Campaign creative pack ₹45,000 ($700). Small UI/UX assignment ₹65,000 ($1,000). Pitch deck $399 or $599. Two revision rounds and editable files. Development and copy are extra.",
+        title: "The 11 NGO drafts are ready for approval",
+        detail: "Send nothing without that approval.",
       },
       {
         id: "n3",
-        title: "Look in the named lead sources",
-        detail: "Companies spending on ads, and companies with a new marketing hire.",
+        title: "Review the 42-studio list and plan",
+        detail: "The plan is a pilot-led pitch and terms. Contact no one yet.",
       },
       {
         id: "n4",
-        title: "NGO free sites",
-        detail: "The strategy includes free sites for NGOs. No organisation is named.",
+        title: "Bring the Upwork deck listing for a final check",
+        detail: "Then recheck that listings are live before applying.",
       },
       {
         id: "n5",
-        title: "Subcontracting",
-        detail: "The strategy includes subcontracting. No rate is set in the note.",
+        title: "Build the store-fix and launch-page offers",
+        detail: "Keep the site offer section as a preview only. Do not merge it live.",
+      },
+    ],
+  },
+  {
+    id: "waiting",
+    badge: "STILL WAITING",
+    title: "On the owner",
+    objective: "The 3 Dec note lists these as still waiting.",
+    kpi: "CODESRIA is due 4 December. HAC is on hold, with a 15 December deadline.",
+    tasks: [
+      {
+        id: "w1",
+        title: "CodeBulls NDA",
+        detail: "Company details and a review before anything goes back.",
       },
       {
-        id: "n6",
-        title: "Emergency offers",
-        detail: "The strategy includes emergency offers. The priced short offer in the pilot list is the pitch deck at $399 and $599.",
+        id: "w2",
+        title: "Ceptrix",
+        detail: "Whether to introduce them to Bristm and commission original PDP concepts.",
+      },
+      {
+        id: "w3",
+        title: "CODESRIA",
+        detail: "Due 4 December.",
+      },
+      {
+        id: "w4",
+        title: "SNP and Himal drafts",
+        detail: "Waiting to be sent.",
+      },
+      {
+        id: "w5",
+        title: "Prospect replies and bounces",
+        detail: "Flag them as they arrive, rather than holding them for a daily note.",
       },
     ],
   },
