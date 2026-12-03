@@ -730,108 +730,92 @@ export const PIPELINE_STAGES = [
     duration: "1 week",
     conversion: "Survey: 15–25% of qualified leads",
     exitCriterion: "A contract is signed and the work can start. We have not reached this stage yet.",
-    ownerAction: "Do not plan a referral ask until a project exists. Zero projects are won as of 27 Nov 2026.",
+    ownerAction: "Do not plan a referral ask until a project exists. Do not ask for a call.",
   },
 ] as const;
 
 export const PUBLISHED_FLOORS =
   "Published starting prices, on the public site: 10-Day Launch Sprint from $4,500 (10 working days), Brand & Web System from $15,000 (6–10 weeks), and Motion & Editorial retainer from $2,500/month with a three-month minimum.";
 
+export const THREE_GOALS = [
+  { n: "01", name: "A paying client", detail: "The work is paid." },
+  { n: "02", name: "A repeatable partner relationship", detail: "The relationship can send work again." },
+  { n: "03", name: "Credible proof of delivery", detail: "We can show that we delivered the work." },
+] as const;
+
 export const HOW_TO_USE = [
   {
     n: "01",
-    title: "Sending a pitch",
-    body: "Read what we are doing, then the pitch rules. One problem, what we would do, how long it takes, and one next step they can take by replying. Do not ask for a call.",
+    title: "Check the three goals",
+    body: "Before chasing a lead, it has to serve a paying client, a repeatable partner relationship, or credible proof of delivery.",
   },
   {
     n: "02",
-    title: "Logging a lead",
-    body: "Find the lead, write the note, send it, then log the lead and its status in the Google Sheet lead tracker. Check Gmail Spam. Replies often land there.",
+    title: "Agencies and studios",
+    body: "Start with a pilot. Use the prices in this note. Each pilot includes two revision rounds and editable files. Development and copy are extra.",
   },
   {
     n: "03",
-    title: "Reading the research",
-    body: "The studio studies, site notes, price bands, and channel shares are October 2026 research. They are not our results and they are not our rate card.",
+    title: "Where leads come from",
+    body: "The lead sources in the 3 Dec 2026 strategy are ad spend and new marketing hires.",
   },
   {
     n: "04",
-    title: "Quoting a price",
-    body: PUBLISHED_FLOORS,
+    title: "The other strategies",
+    body: "NGO free sites, subcontracting, and the emergency offers are part of the same note. Do not add clients or numbers that are not written there.",
   },
   {
     n: "05",
-    title: "Choosing the next action",
-    body: "Use What's next. The gap is turning conversations into paid work. The lever is proof: a Figma showcase file and honest case studies.",
+    title: "How we reply",
+    body: "Stay in email or chat. Do not ask for a call. Do not offer a call.",
   },
 ] as const;
 
-export const TEAM = [
-  { name: "Hritik Jaiswal", role: "Project lead" },
-  { name: "Rishabh", role: "Strategy, content, and marketing" },
-  { name: "Rishi", role: "Graphics and front-end" },
-  { name: "Akansha", role: "Development" },
-] as const;
-
-export const OPERATING_CHANNELS = [
+export const STRATEGIES = [
   {
     num: "01",
-    name: "Cold email",
-    status: "Running",
-    summary:
-      "Sent in batches of 100, with 300 planned in total. About 183 had gone out by 27 Nov 2026. Mail is sent from create@perpixel.agency, up to 60 on a weekday run. Every lead and status goes into the Google Sheet lead tracker.",
+    name: "Pilot-first, for agencies and studios",
+    goal: "Start with a small paid pilot instead of a full engagement.",
+    status: "Set in the 3 Dec 2026 strategy. The prices and terms are below. The note does not record how many pilots have been sold.",
   },
   {
     num: "02",
-    name: "Partner referrals",
-    status: "Most replies",
-    summary:
-      "Outreach to Shopify, Webflow, and development shops, and to PR firms. The deal is two-way: we design in Figma and they build. Each side keeps its own contract and billing. Commission is optional, or a flat percentage, and it runs both ways. Replies so far include Bristm, Ceptrix, City Road Communications, and Vayuverse.",
+    name: "Lead sources",
+    goal: "Look for companies that are spending on ads, and companies that have just hired someone in marketing.",
+    status: "Named as the lead sources in the 3 Dec 2026 strategy. The note does not give a lead count.",
   },
   {
     num: "03",
-    name: "Direct brand pitches",
-    status: "Running",
-    summary:
-      "D2C and Shopify brands. Each note carries one specific idea for that brand, not a general list of services.",
+    name: "NGO free sites",
+    goal: "Make a site for an NGO at no charge.",
+    status: "Named in the 3 Dec 2026 strategy. No NGO is named, and no count is given.",
   },
   {
     num: "04",
-    name: "Freelance platforms",
-    status: "Daily",
-    summary:
-      "Upwork. Keep a shortlist each day. Open the listing again before applying, and skip it if it is no longer live.",
+    name: "Subcontracting",
+    goal: "Take work as a subcontractor.",
+    status: "Named in the 3 Dec 2026 strategy. The note does not set a rate.",
   },
   {
     num: "05",
-    name: "Public RFPs and tenders",
-    status: "Only if eligible",
-    summary:
-      "Apply only when we are allowed to. Many are limited to the US or North America. Check eligibility before spending time on the response.",
+    name: "Emergency offers",
+    goal: "Have a ready offer when the work is urgent.",
+    status: "Named in the 3 Dec 2026 strategy. The priced short offer written with the pilot list is the pitch deck, at $399 and $599.",
   },
 ] as const;
 
-export const PITCH_RULES = [
-  "Write it like a collaboration invite: simple, friendly, and in plain words.",
-  "Name one clear problem, what we would do, how long it takes, and one easy next step they can take by replying.",
-  "Use a casual tone for relaxed founders. Use a more polished tone for senior or formal leaders.",
-  "Never ask for a call. Never offer a call. Stay in chat or email.",
-  "Sign every note: Hritik Jaiswal, Project lead / The PerPixel team.",
+export const PILOT_OFFERS = [
+  { name: "Landing page", price: "₹55,000 ($850)" },
+  { name: "Campaign creative pack", price: "₹45,000 ($700)" },
+  { name: "Small UI/UX assignment", price: "₹65,000 ($1,000)" },
+  { name: "Pitch deck", price: "$399 / $599" },
 ] as const;
 
-export const OPERATING_PROCESS = [
-  { step: "01", name: "Find", detail: "Pick the lead from the channel you are working: a batch, a partner, a brand, Upwork, or an eligible tender." },
-  { step: "02", name: "Write", detail: "One problem, what we would do, how long it takes, and one reply step. Match the tone to the reader." },
-  { step: "03", name: "Send", detail: "Cold email goes from create@perpixel.agency. Keep a weekday run to 60 or fewer." },
-  { step: "04", name: "Log", detail: "Write the lead and its status in the Google Sheet lead tracker before moving on." },
-  { step: "05", name: "Check", detail: "Look for bounces and replies. Check Gmail Spam. Replies often land there." },
-  { step: "06", name: "Hand over", detail: "Once a person replies, the team takes the conversation personally. If a partner asks for proof, send PixieKat and a Figma showcase file." },
-] as const;
-
-export const OPERATING_RESULTS = [
-  { figure: "~224", label: "Leads in the tracker" },
-  { figure: "~12", label: "Human replies" },
-  { figure: "5", label: "Active conversations" },
-  { figure: "0", label: "Projects won" },
+export const PILOT_TERMS = [
+  "Two revision rounds.",
+  "Editable files are included.",
+  "Development is extra.",
+  "Copy is extra.",
 ] as const;
 
 export const CASE_STUDY_BLUEPRINTS = [
@@ -846,7 +830,7 @@ export const CASE_STUDY_BLUEPRINTS = [
     problem: "A client needed a gaming top-up store designed and built, not a concept frame.",
     strategy: "Branding and the store were done together: identity, the shop, and the build.",
     deliverables: "The store is live at pixiekat.store. We do not have usage numbers or a testimonial.",
-    whyItSells: "This is the live proof we can send. Partners who ask for work get PixieKat plus a Figma showcase file.",
+    whyItSells: "This is the only live client work.",
   },
   {
     tag: "BUILT, NOW OFFLINE",
@@ -885,65 +869,52 @@ export const CASE_STUDY_BLUEPRINTS = [
     linkLabel: "Start from the PixieKat case study",
     image: "/projects/pixiekat/hero.webp",
     video: "",
-    problem: "About 12 people have replied and 5 conversations are active. None is paid work yet, and we have no testimonials.",
-    strategy: "Put a Figma showcase file and written case studies in front of those conversations. Keep the facts straight.",
-    deliverables: "PixieKat as the live store. The two Shopify themes as offline work. Everything else marked concept work.",
-    whyItSells: "This is the gap. More sending will not fix a conversation that stalls on proof.",
+    problem: "PixieKat is the only live client work. The 3 Dec 2026 strategy does not add another live client.",
+    strategy: "Send PixieKat when someone asks what we have shipped. Do not invent a second live client, a usage number, or a testimonial.",
+    deliverables: "The live store at pixiekat.store.",
+    whyItSells: "Credible proof of delivery, and nothing beyond what we can open.",
   },
 ] as const;
 
 export const NEXT_PLAN_PHASES = [
   {
     id: "next",
-    badge: "WHAT'S NEXT",
-    title: "The short list",
+    badge: "3 DEC 2026",
+    title: "What the strategy says to do",
     objective:
-      "As of 27 Nov 2026. The October 30/60/90 plan is retired. It asked for sales calls, Loom videos, a fixed 10% referral fee, directory sign-ups, and two discounted projects. That is not the work we are running.",
-    kpi: "5 open conversations. 0 won. Keep costs low. Proof is the lever.",
+      "Dated 3 Dec 2026. A piece of work has to serve a paying client, a repeatable partner relationship, or credible proof of delivery. Do not ask for a call.",
+    kpi: "PixieKat is the only live client work. No new win count is in this note.",
     tasks: [
       {
         id: "n1",
-        title: "Finish the cold-email plan without raising the pace",
-        detail:
-          "300 notes planned, about 183 sent by 27 Nov 2026, in batches of 100, no more than 60 on a weekday, from create@perpixel.agency. Log every lead and status in the Google Sheet.",
+        title: "Use the three-goal rule",
+        detail: "Paying client, repeatable partner relationship, or credible proof of delivery.",
       },
       {
         id: "n2",
-        title: "Check Gmail Spam on every reply pass",
+        title: "Offer a pilot to agencies and studios",
         detail:
-          "Replies often land in Spam. When a person replies, the team takes that conversation over personally. Do not hand it back to a template.",
+          "Landing page ₹55,000 ($850). Campaign creative pack ₹45,000 ($700). Small UI/UX assignment ₹65,000 ($1,000). Pitch deck $399 or $599. Two revision rounds and editable files. Development and copy are extra.",
       },
       {
         id: "n3",
-        title: "Stay with the partner threads",
-        detail:
-          "This is the segment writing back. Names already in those replies include Bristm, Ceptrix, City Road Communications, and Vayuverse. We design in Figma, they build, and each side keeps its own contract and billing. Commission is optional, or a flat percentage both ways.",
+        title: "Look in the named lead sources",
+        detail: "Companies spending on ads, and companies with a new marketing hire.",
       },
       {
         id: "n4",
-        title: "Put proof in front of the five conversations",
-        detail:
-          "Send PixieKat (pixiekat.store) and a Figma showcase file. Write case studies that stay honest: one live client store, two Shopify themes that are offline because that business closed, and concept work labelled as concept work. Do not add testimonials we do not have.",
+        title: "NGO free sites",
+        detail: "The strategy includes free sites for NGOs. No organisation is named.",
       },
       {
         id: "n5",
-        title: "Pitch D2C and Shopify brands with one concrete idea",
-        detail: "One problem for that brand, what we would do, how long it takes, and a next step they can take by reply.",
+        title: "Subcontracting",
+        detail: "The strategy includes subcontracting. No rate is set in the note.",
       },
       {
         id: "n6",
-        title: "Keep the Upwork shortlist daily",
-        detail: "Open the listing again before applying. If it is gone, skip it.",
-      },
-      {
-        id: "n7",
-        title: "Open a public RFP only after eligibility is checked",
-        detail: "Many are limited to the US or North America. If we are not eligible, do not write the response.",
-      },
-      {
-        id: "n8",
-        title: "Spend the next effort on conversations, not on more tools",
-        detail: "Five conversations are active and none is paid work. Keep usage and sending costs low.",
+        title: "Emergency offers",
+        detail: "The strategy includes emergency offers. The priced short offer in the pilot list is the pitch deck at $399 and $599.",
       },
     ],
   },

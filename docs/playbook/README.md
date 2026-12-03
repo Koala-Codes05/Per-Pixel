@@ -12,4 +12,4 @@ Open it at `/playbook` on a local or deployed site. The page metadata is `noinde
 
 Competitor screenshots used by the dossier are in `public/research/shots/`. Longer research notes stay in `research/`.
 
-Read "How to use this" and "What we're doing" before the studio research. Channel shares, close rates, and price bands are October 2026 research, not PerPixel results. Published starting prices live on the public offers: 10-Day Launch Sprint from $4,500, Brand & Web System from $15,000, Motion & Editorial retainer from $2,500/month.
+Read "How to use this" and the 3 Dec 2026 strategy before the studio research. Channel shares, close rates, and the market price bands are October 2026 research, not PerPixel results. The pilot prices in the strategy are separate from the public offers: landing page ₹55,000 ($850), campaign creative pack ₹45,000 ($700), small UI/UX assignment ₹65,000 ($1,000), and pitch deck $399 or $599.

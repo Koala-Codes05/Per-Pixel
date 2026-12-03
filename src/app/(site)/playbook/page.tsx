@@ -6,7 +6,7 @@ import { HOW_TO_USE } from "@/components/playbook/playbook-data";
 export const metadata: Metadata = {
   title: "Internal growth playbook",
   description:
-    "Internal notes on how PerPixel finds work, plus October 2026 research on other studios, pricing, and case studies.",
+    "Internal 3 Dec 2026 strategy: three goals, pilot prices, and the named ways we find work. Later sections are research.",
   robots: { index: false, follow: false },
 };
 
@@ -51,27 +51,27 @@ export default function PlaybookPage() {
 
           <Reveal delay={60} className="mt-10 grid gap-8 lg:grid-cols-12">
             <p className="max-w-[54ch] text-base leading-relaxed text-ink/75 lg:col-span-5">
-              We are PerPixel, a design and development studio. Branding and web are one job:
-              branding, visual identity, web and store design, motion, and development. The public
-              site is perpixel.agency. Figures below are the tracker on 27 Nov 2026, not targets.
+              The 3 Dec 2026 strategy is the rule for what we chase. A piece of work has to earn a
+              paying client, a repeatable partner relationship, or credible proof of delivery.
+              PixieKat is the only live client work.
             </p>
 
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:col-span-7">
               <div className="rounded-card bg-blush p-5">
-                <p className="font-serif text-4xl leading-none">4</p>
-                <p className="mt-2 text-xs text-ink/70">People on the team</p>
+                <p className="font-serif text-4xl leading-none">3</p>
+                <p className="mt-2 text-xs text-ink/70">Goals a piece of work must serve</p>
               </div>
               <div className="rounded-card bg-butter p-5">
-                <p className="font-serif text-4xl leading-none">~183</p>
-                <p className="mt-2 text-xs text-ink/70">Cold emails sent, of 300 planned</p>
+                <p className="font-serif text-4xl leading-none">₹55k</p>
+                <p className="mt-2 text-xs text-ink/70">Landing page pilot, $850</p>
               </div>
               <div className="rounded-card bg-sage p-5">
-                <p className="font-serif text-4xl leading-none">5</p>
-                <p className="mt-2 text-xs text-ink/70">Active conversations, from about 12 replies</p>
+                <p className="font-serif text-4xl leading-none">$399</p>
+                <p className="mt-2 text-xs text-ink/70">Pitch deck, or $599</p>
               </div>
               <div className="rounded-card border border-line bg-white p-5">
-                <p className="font-serif text-4xl leading-none">0</p>
-                <p className="mt-2 text-xs text-ink/70">Paid projects won so far</p>
+                <p className="font-serif text-4xl leading-none">1</p>
+                <p className="mt-2 text-xs text-ink/70">Live client store: PixieKat</p>
               </div>
             </div>
           </Reveal>
