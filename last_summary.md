@@ -21,4 +21,5 @@
 
 ## Current state and next step
 
-- This stays on the existing preview pull request. Do not merge it.
+- Rebased onto main after the pitch deck page landed. `/playbook` stays a direct URL: `noindex, nofollow`, unlinked, and disallowed in `robots.txt`.
+- Merge this branch and confirm the production deployment.
